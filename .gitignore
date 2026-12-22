@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.kiro/settings/
+
+# Regenerable outputs (see README "How to run")
+# data/processed/ is rebuilt by:  python -m src.pipeline
+# models/ is rebuilt by:          python scripts/train_all.py
+data/processed/
+models/
+
+# Temporary modification scripts (don't commit these)
+*_backup.py
+modify_*.py
+apply_*.py
+remove_*.py
+cleanup_*.ps1
+
+# Local notes & assistant context (don't commit/push these)
+CHANGES_SUMMARY.txt
+FINAL_STATUS.md
+GITHUB_PUSH_GUIDE.md
+PROJECT_CONTEXT_FOR_AI.md
+URDU_ENCODING_FIX.md
+WORKSPACE_AUDIT.md
+
+# Optional documentation (commit if you want to keep history)
+# IMPLEMENTATION_COMPLETE.md
